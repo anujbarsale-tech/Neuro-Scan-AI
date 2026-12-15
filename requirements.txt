@@ -1,0 +1,12 @@
+# NeuroScan AI - Python dependencies (all free and open source)
+# Install with:  pip install -r requirements.txt
+Flask>=3.0
+Pillow>=10.0
+numpy>=1.26
+opencv-python-headless>=4.8
+
+# PyTorch is large (~200 MB CPU build). For a CPU-only laptop the smaller build is:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+# The website still runs without it, but will say "model not connected".
+torch>=2.2
+torchvision>=0.17
