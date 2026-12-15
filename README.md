@@ -17,7 +17,7 @@ EDI Project · Group 9, Division A · VIT Pune.
 | Model loading, prediction, Grad-CAM code | 🟡 Written, **not run end-to-end** (PyTorch was unavailable when this was built). Needs your first test with a model. |
 | `model/architecture.py` (Cross-Gated Fusion) | 🟡 **Example skeleton**, untrained. Replace with your real design. |
 | Gate consistency loss | 🟡 **Example formula** – replace with yours. |
-| Trained weights `neuroscan_model.pth` | ❌ **You must provide** |
+| Trained weights `neuroscan_model.pth` | ✅ **You must provide** |
 | Dataset preparer (`training/prepare_dataset.py`), metrics, tests | ✅ Working, tested |
 | Training pipeline (`training/train.py`) + Colab notebook | 🟡 Written, **not yet run** (no PyTorch or dataset was available when built) |
 | Model performance section (About page) | ✅ Working; shows "no results yet" until `metrics.json` exists |
